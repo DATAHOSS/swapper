@@ -1,0 +1,12 @@
+{
+  "name": "swapper",
+  "version": "1.0.1",
+  "description": "Chrome extension that swaps text between the Facebook search box and Facebook status update composer.",
+  "author": "djred",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "check": "node --check src/background.js && node --check src/content.js",
+    "package": "sh scripts/package.sh"
+  }
+}
